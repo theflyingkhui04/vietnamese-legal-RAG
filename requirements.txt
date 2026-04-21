@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langgraph
+streamlit
+qdrant-client
+fastembed
+rank-bm25
+pytrec_eval
+requests
+pydantic
